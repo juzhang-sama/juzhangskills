@@ -1,0 +1,38 @@
+{
+  "name": "@juzhang-sama/juzhangskills",
+  "version": "1.0.0",
+  "description": "一套用于 AI 辅助开发的 Augment Skills 集合",
+  "keywords": [
+    "augment",
+    "ai",
+    "skills",
+    "development",
+    "rag",
+    "accessibility",
+    "documentation"
+  ],
+  "author": "juzhang-sama",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/juzhang-sama/juzhangskills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juzhang-sama/juzhangskills/issues"
+  },
+  "homepage": "https://github.com/juzhang-sama/juzhangskills#readme",
+  "files": [
+    "skills/**/*"
+  ],
+  "scripts": {
+    "install-all": "node scripts/install-all.js",
+    "install-skill": "node scripts/install-skill.js"
+  },
+  "bin": {
+    "augment-skill": "./scripts/cli.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
